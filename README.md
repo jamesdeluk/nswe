@@ -2,6 +2,8 @@
 
 Streamlit app that lets a user click a point on a map, auto-detects the mainland country, and computes geodesic NSWE percentages.
 
+Test it at [https://nswe-check.streamlit.app/](https://nswe-check.streamlit.app/)
+
 It includes a basemap selector:
 - `OpenStreetMap (labels)` (default)
 - `CartoDB` labeled alternatives
